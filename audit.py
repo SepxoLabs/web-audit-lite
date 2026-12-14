@@ -24,6 +24,11 @@ from urllib.parse import urlparse
 
 USER_AGENT = "WebAuditLite/1.0 (+https://webmatkhach.sepxolabs.com/)"
 
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 class PageParser(HTMLParser):
     def __init__(self):
